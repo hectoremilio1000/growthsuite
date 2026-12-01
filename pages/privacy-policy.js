@@ -8,11 +8,11 @@ const sections = [
   { id: "finalidades", num: "03", title: "Finalidades del tratamiento" },
   { id: "base-legal", num: "04", title: "Base legal y consentimiento" },
   { id: "transferencias", num: "05", title: "Transferencias de datos" },
-  { id: "cookies", num: "06", title: "Cookies y tecnologias" },
-  { id: "conservacion", num: "07", title: "Conservacion de datos" },
+  { id: "cookies", num: "06", title: "Cookies y tecnologías" },
+  { id: "conservacion", num: "07", title: "Conservación de datos" },
   { id: "seguridad", num: "08", title: "Medidas de seguridad" },
   { id: "arco", num: "09", title: "Derechos ARCO" },
-  { id: "revocacion", num: "10", title: "Revocacion del consentimiento" },
+  { id: "revocacion", num: "10", title: "Revocación del consentimiento" },
   { id: "terceros", num: "11", title: "Datos de terceros" },
   { id: "menores", num: "12", title: "Menores de edad" },
   { id: "enlaces", num: "13", title: "Enlaces a terceros" },
@@ -43,7 +43,7 @@ export default function PrivacyPolicy() {
               datos personales.
             </p>
             <div className="pp-hero-meta">
-              <span>Ultima actualizacion: 20 de febrero de 2026</span>
+              <span>Última actualización: 20 de febrero de 2026</span>
               <span className="pp-hero-dot" aria-hidden="true" />
               <span>Conforme a la LFPDPPP</span>
             </div>
@@ -72,9 +72,9 @@ export default function PrivacyPolicy() {
             <div className="pp-content">
               <p className="pp-intro">
                 Este Aviso de Privacidad Integral (el &ldquo;Aviso&rdquo;) se
-                emite conforme a la Ley Federal de Proteccion de Datos Personales
-                en Posesion de los Particulares y su Reglamento (la
-                &ldquo;LFPDPPP&rdquo;) y aplica cuando interactuas con nuestro
+                emite conforme a la Ley Federal de Protección de Datos Personales
+                en Posesión de los Particulares y su Reglamento (la
+                &ldquo;LFPDPPP&rdquo;) y aplica cuando interactúas con nuestro
                 sitio web, formularios, demostraciones, comunicaciones y la
                 plataforma Growthsuite (los &ldquo;Servicios&rdquo;).
               </p>
@@ -96,8 +96,8 @@ export default function PrivacyPolicy() {
                   <div className="pp-info-card">
                     <span className="pp-info-label">Domicilio</span>
                     <span className="pp-info-value">
-                      Av. Baja California 275, piso 5, Hipodromo, Cuauhtemoc,
-                      06100 Ciudad de Mexico, CDMX
+                      Av. Baja California 275, piso 5, Hipódromo, Cuauhtémoc,
+                      06100 Ciudad de México, CDMX
                     </span>
                   </div>
                   <div className="pp-info-card">
@@ -123,57 +123,57 @@ export default function PrivacyPolicy() {
                 </p>
 
                 <div className="pp-data-section">
-                  <h3>A) Datos de identificacion y contacto</h3>
+                  <h3>A) Datos de identificación y contacto</h3>
                   <ul>
                     <li>Nombre completo y/o nombre comercial</li>
-                    <li>Correo electronico</li>
-                    <li>Numero de telefono / WhatsApp</li>
+                    <li>Correo electrónico</li>
+                    <li>Número de teléfono / WhatsApp</li>
                     <li>Puesto/rol en el negocio</li>
-                    <li>Empresa/organizacion y giro</li>
+                    <li>Empresa/organización y giro</li>
                   </ul>
                 </div>
 
                 <div className="pp-data-section">
-                  <h3>B) Datos del negocio (operacion)</h3>
+                  <h3>B) Datos del negocio (operación)</h3>
                   <ul>
                     <li>Nombre del restaurante o sucursal</li>
                     <li>
-                      Ubicacion aproximada (ciudad/estado), direccion del negocio
+                      Ubicación aproximada (ciudad/estado), dirección del negocio
                     </li>
                     <li>
                       Necesidades operativas, tamano del equipo, horarios de
-                      operacion
+                      operación
                     </li>
                     <li>
-                      Informacion de uso del POS y flujos operativos (pedidos,
+                      Información de uso del POS y flujos operativos (pedidos,
                       cancelaciones, inventario) compartida para demo/soporte
                     </li>
                   </ul>
                 </div>
 
                 <div className="pp-data-section">
-                  <h3>C) Datos de cuenta y autenticacion</h3>
+                  <h3>C) Datos de cuenta y autenticación</h3>
                   <ul>
                     <li>Identificadores de usuario</li>
-                    <li>Credenciales (contrasena/PIN) en forma cifrada/hasheada</li>
+                    <li>Credenciales (contraseña/PIN) en forma cifrada/hasheada</li>
                     <li>
-                      Tokens de acceso, registros de inicio de sesion y actividad
+                      Tokens de acceso, registros de inicio de sesión y actividad
                     </li>
                   </ul>
                 </div>
 
                 <div className="pp-data-section">
-                  <h3>D) Datos tecnicos y de uso (automaticos)</h3>
+                  <h3>D) Datos técnicos y de uso (automáticos)</h3>
                   <ul>
                     <li>
-                      Direccion IP, tipo de navegador, sistema operativo, idioma
+                      Dirección IP, tipo de navegador, sistema operativo, idioma
                     </li>
                     <li>Identificadores de dispositivo</li>
                     <li>
-                      Paginas visitadas, clics, tiempos de navegacion, eventos de
+                      Páginas visitadas, clics, tiempos de navegación, eventos de
                       uso
                     </li>
-                    <li>Registros (logs) y datos de diagnostico</li>
+                    <li>Registros (logs) y datos de diagnóstico</li>
                   </ul>
                 </div>
 
@@ -204,7 +204,7 @@ export default function PrivacyPolicy() {
                     <strong>Importante</strong>
                     <p>
                       Growthsuite no solicita datos personales sensibles (salud,
-                      religion, afiliacion politica, orientacion sexual). Si por
+                      religión, afiliación política, orientación sexual). Si por
                       error compartes datos sensibles, podremos suprimirlos o
                       pedirte que uses un canal alterno.
                     </p>
@@ -222,7 +222,7 @@ export default function PrivacyPolicy() {
                 <h3>Finalidades primarias (necesarias)</h3>
                 <ul>
                   <li>
-                    Atender solicitudes (demo, contacto, cotizacion, informacion
+                    Atender solicitudes (demo, contacto, cotización, información
                     comercial)
                   </li>
                   <li>
@@ -231,10 +231,10 @@ export default function PrivacyPolicy() {
                   </li>
                   <li>
                     Prestar los Servicios y operar funcionalidades (soporte,
-                    configuracion, incidencias)
+                    configuración, incidencias)
                   </li>
                   <li>
-                    Procesar y dar seguimiento a tickets de soporte y atencion al
+                    Procesar y dar seguimiento a tickets de soporte y atención al
                     cliente
                   </li>
                   <li>
@@ -242,7 +242,7 @@ export default function PrivacyPolicy() {
                     proteger infraestructura
                   </li>
                   <li>
-                    Cumplimiento legal y atencion de requerimientos de autoridad
+                    Cumplimiento legal y atención de requerimientos de autoridad
                     competente
                   </li>
                 </ul>
@@ -250,16 +250,16 @@ export default function PrivacyPolicy() {
                 <h3>Finalidades secundarias (opcionales)</h3>
                 <p>
                   Con tu consentimiento (o si no te opones cuando corresponda),
-                  tambien podemos usar tus datos para:
+                  también podemos usar tus datos para:
                 </p>
                 <ul>
                   <li>
                     Comunicaciones de marketing (novedades, lanzamientos,
                     promociones)
                   </li>
-                  <li>Encuestas de satisfaccion y estudios de mercado</li>
+                  <li>Encuestas de satisfacción y estudios de mercado</li>
                   <li>
-                    Mejorar la experiencia mediante analitica y medicion de
+                    Mejorar la experiencia mediante analítica y medición de
                     rendimiento
                   </li>
                   <li>
@@ -280,7 +280,7 @@ export default function PrivacyPolicy() {
                     </svg>
                   </div>
                   <div>
-                    <strong>Oposicion a finalidades secundarias</strong>
+                    <strong>Oposición a finalidades secundarias</strong>
                     <p>
                       Escribe a{" "}
                       <a
@@ -289,7 +289,7 @@ export default function PrivacyPolicy() {
                       >
                         clientes@growthsuite.com.mx
                       </a>{" "}
-                      con el asunto &ldquo;Oposicion a finalidades
+                      con el asunto &ldquo;Oposición a finalidades
                       secundarias&rdquo;.
                     </p>
                   </div>
@@ -307,11 +307,11 @@ export default function PrivacyPolicy() {
                 </p>
                 <ul>
                   <li>
-                    La relacion comercial/contractual actual o potencial contigo
+                    La relación comercial/contractual actual o potencial contigo
                   </li>
                   <li>
                     Tu consentimiento, cuando la LFPDPPP lo requiera (finalidades
-                    secundarias, ciertos usos de cookies, grabacion de llamadas)
+                    secundarias, ciertos usos de cookies, grabación de llamadas)
                   </li>
                   <li>Obligaciones legales aplicables</li>
                 </ul>
@@ -321,18 +321,18 @@ export default function PrivacyPolicy() {
               <article id="transferencias" className="pp-article">
                 <div className="pp-article-header">
                   <span className="pp-num">05</span>
-                  <h2>Transferencias de datos (comparticion)</h2>
+                  <h2>Transferencias de datos (compartición)</h2>
                 </div>
                 <p>
-                  Growthsuite <strong>no vende tu informacion</strong>. Podemos
-                  compartir datos unicamente en los siguientes casos:
+                  Growthsuite <strong>no vende tu información</strong>. Podemos
+                  compartir datos únicamente en los siguientes casos:
                 </p>
                 <div className="pp-card-grid">
                   <div className="pp-transfer-card">
                     <h4>Proveedores</h4>
                     <p>
                       Encargados que nos apoyan a operar la plataforma (hosting,
-                      base de datos, analitica, mensajeria), bajo contratos de
+                      base de datos, analítica, mensajería), bajo contratos de
                       confidencialidad y seguridad.
                     </p>
                   </div>
@@ -347,9 +347,9 @@ export default function PrivacyPolicy() {
                   <div className="pp-transfer-card">
                     <h4>Operaciones corporativas</h4>
                     <p>
-                      Fusion, adquisicion o reorganizacion donde tus datos podrian
+                      Fusión, adquisición o reorganización donde tus datos podrían
                       transferirse como parte de los activos, manteniendo medidas
-                      de proteccion.
+                      de protección.
                     </p>
                   </div>
                 </div>
@@ -363,18 +363,18 @@ export default function PrivacyPolicy() {
               <article id="cookies" className="pp-article">
                 <div className="pp-article-header">
                   <span className="pp-num">06</span>
-                  <h2>Uso de cookies y tecnologias similares</h2>
+                  <h2>Uso de cookies y tecnologías similares</h2>
                 </div>
                 <p>
-                  Podemos utilizar cookies, pixeles y tecnologias similares para:
+                  Podemos utilizar cookies, píxeles y tecnologías similares para:
                 </p>
                 <ul>
-                  <li>Recordar preferencias y sesion</li>
+                  <li>Recordar preferencias y sesión</li>
                   <li>Analizar rendimiento del sitio</li>
-                  <li>Medir campanas y mejorar experiencia</li>
+                  <li>Medir campañas y mejorar experiencia</li>
                 </ul>
                 <p>
-                  Puedes deshabilitar cookies desde la configuracion de tu
+                  Puedes deshabilitar cookies desde la configuración de tu
                   navegador. Si deshabilitas ciertas cookies, es posible que
                   algunas funciones no operen correctamente.
                 </p>
@@ -384,12 +384,12 @@ export default function PrivacyPolicy() {
               <article id="conservacion" className="pp-article">
                 <div className="pp-article-header">
                   <span className="pp-num">07</span>
-                  <h2>Conservacion (retencion) de datos</h2>
+                  <h2>Conservación (retención) de datos</h2>
                 </div>
                 <p>Conservaremos tus datos:</p>
                 <ul>
                   <li>
-                    Mientras exista una relacion comercial/contractual o sea
+                    Mientras exista una relación comercial/contractual o sea
                     necesario para prestarte los Servicios
                   </li>
                   <li>
@@ -410,7 +410,7 @@ export default function PrivacyPolicy() {
                   <h2>Medidas de seguridad</h2>
                 </div>
                 <p>
-                  Implementamos medidas tecnicas, administrativas y organizativas
+                  Implementamos medidas técnicas, administrativas y organizativas
                   razonables para proteger tus datos, incluyendo:
                 </p>
                 <div className="pp-security-grid">
@@ -423,7 +423,7 @@ export default function PrivacyPolicy() {
                         fill="none"
                       />
                     </svg>
-                    <span>Controles de acceso y autenticacion</span>
+                    <span>Controles de acceso y autenticación</span>
                   </div>
                   <div className="pp-security-item">
                     <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
@@ -435,7 +435,7 @@ export default function PrivacyPolicy() {
                         strokeLinejoin="round"
                       />
                     </svg>
-                    <span>Cifrado en transito (HTTPS/TLS)</span>
+                    <span>Cifrado en tránsito (HTTPS/TLS)</span>
                   </div>
                   <div className="pp-security-item">
                     <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
@@ -447,7 +447,7 @@ export default function PrivacyPolicy() {
                         strokeLinejoin="round"
                       />
                     </svg>
-                    <span>Monitoreo, logs y proteccion contra intrusiones</span>
+                    <span>Monitoreo, logs y protección contra intrusiones</span>
                   </div>
                   <div className="pp-security-item">
                     <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
@@ -459,7 +459,7 @@ export default function PrivacyPolicy() {
                         strokeLinejoin="round"
                       />
                     </svg>
-                    <span>Principio de minimo privilegio</span>
+                    <span>Principio de mínimo privilegio</span>
                   </div>
                   <div className="pp-security-item">
                     <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
@@ -475,7 +475,7 @@ export default function PrivacyPolicy() {
                   </div>
                 </div>
                 <p className="pp-muted">
-                  Ningun sistema es 100% infalible; si identificamos un incidente
+                  Ningún sistema es 100% infalible; si identificamos un incidente
                   relevante, tomaremos acciones razonables para mitigarlo y, cuando
                   corresponda, notificarlo.
                 </p>
@@ -499,29 +499,29 @@ export default function PrivacyPolicy() {
                   <div className="pp-arco-card">
                     <span className="pp-arco-letter">R</span>
                     <div>
-                      <strong>Rectificacion</strong>
+                      <strong>Rectificación</strong>
                       <p>Corregir datos inexactos</p>
                     </div>
                   </div>
                   <div className="pp-arco-card">
                     <span className="pp-arco-letter">C</span>
                     <div>
-                      <strong>Cancelacion</strong>
+                      <strong>Cancelación</strong>
                       <p>Eliminar datos innecesarios</p>
                     </div>
                   </div>
                   <div className="pp-arco-card">
                     <span className="pp-arco-letter">O</span>
                     <div>
-                      <strong>Oposicion</strong>
-                      <p>Oponerte a finalidades especificas</p>
+                      <strong>Oposición</strong>
+                      <p>Oponerte a finalidades específicas</p>
                     </div>
                   </div>
                 </div>
 
                 <h3>Como ejercer ARCO</h3>
                 <p>
-                  Envia un correo a{" "}
+                  Envía un correo a{" "}
                   <a
                     href="mailto:clientes@growthsuite.com.mx"
                     className="pp-link"
@@ -533,14 +533,14 @@ export default function PrivacyPolicy() {
                 <ul>
                   <li>Nombre del titular y medio para responderte</li>
                   <li>
-                    Descripcion clara del derecho que deseas ejercer
+                    Descripción clara del derecho que deseas ejercer
                   </li>
                   <li>
-                    Datos que ayuden a localizar tu informacion (correo, telefono,
+                    Datos que ayuden a localizar tu información (correo, teléfono,
                     empresa)
                   </li>
                   <li>
-                    Identificacion oficial o documento que acredite tu identidad
+                    Identificación oficial o documento que acredite tu identidad
                   </li>
                 </ul>
                 <p>
@@ -552,10 +552,10 @@ export default function PrivacyPolicy() {
               <article id="revocacion" className="pp-article">
                 <div className="pp-article-header">
                   <span className="pp-num">10</span>
-                  <h2>Revocacion del consentimiento</h2>
+                  <h2>Revocación del consentimiento</h2>
                 </div>
                 <p>
-                  Puedes revocar tu consentimiento o limitar el uso/divulgacion de
+                  Puedes revocar tu consentimiento o limitar el uso/divulgación de
                   tus datos escribiendo a{" "}
                   <a
                     href="mailto:clientes@growthsuite.com.mx"
@@ -566,8 +566,8 @@ export default function PrivacyPolicy() {
                   con el asunto:
                 </p>
                 <ul>
-                  <li>&ldquo;Revocacion de consentimiento&rdquo;</li>
-                  <li>&ldquo;Limitacion de uso de datos&rdquo;</li>
+                  <li>&ldquo;Revocación de consentimiento&rdquo;</li>
+                  <li>&ldquo;Limitación de uso de datos&rdquo;</li>
                 </ul>
               </article>
 
@@ -579,7 +579,7 @@ export default function PrivacyPolicy() {
                 </div>
                 <p>
                   Si nos compartes datos de terceros (por ejemplo, miembros del
-                  equipo), declaras que cuentas con la autorizacion necesaria para
+                  equipo), declaras que cuentas con la autorización necesaria para
                   hacerlo y que les informaste este Aviso.
                 </p>
               </article>
@@ -591,9 +591,9 @@ export default function PrivacyPolicy() {
                   <h2>Menores de edad</h2>
                 </div>
                 <p>
-                  Los Servicios estan orientados a uso empresarial. No estan
+                  Los Servicios están orientados a uso empresarial. No están
                   dirigidos a menores. Si detectamos datos de menores sin
-                  autorizacion, podremos eliminarlos.
+                  autorización, podremos eliminarlos.
                 </p>
               </article>
 
@@ -605,7 +605,7 @@ export default function PrivacyPolicy() {
                 </div>
                 <p>
                   Nuestro sitio o comunicaciones pueden incluir enlaces a sitios de
-                  terceros. Growthsuite no es responsable de sus practicas de
+                  terceros. Growthsuite no es responsable de sus prácticas de
                   privacidad. Te recomendamos revisar sus avisos.
                 </p>
               </article>
@@ -618,8 +618,8 @@ export default function PrivacyPolicy() {
                 </div>
                 <p>
                   Podremos actualizar este Aviso por mejoras o cambios legales.
-                  Publicaremos la version vigente indicando la fecha de ultima
-                  actualizacion. Si los cambios son sustanciales, haremos esfuerzos
+                  Publicaremos la versión vigente indicando la fecha de última
+                  actualización. Si los cambios son sustanciales, haremos esfuerzos
                   razonables por notificarte.
                 </p>
               </article>
@@ -631,7 +631,7 @@ export default function PrivacyPolicy() {
                   <h2>Contacto</h2>
                 </div>
                 <p>
-                  Para preguntas, solicitudes ARCO, revocacion o cualquier asunto
+                  Para preguntas, solicitudes ARCO, revocación o cualquier asunto
                   de privacidad:
                 </p>
                 <div className="pp-contact-card">
@@ -679,7 +679,7 @@ export default function PrivacyPolicy() {
                       />
                     </svg>
                     <span>
-                      Av. Baja California 275, piso 5, Hipodromo, Cuauhtemoc,
+                      Av. Baja California 275, piso 5, Hipódromo, Cuauhtémoc,
                       06100 CDMX
                     </span>
                   </div>
