@@ -42,6 +42,7 @@ export default function FoodbotFooter() {
           <div className="fb-footer-links flex gap-4">
             <Link href="/contacto">Contacto</Link>
             <Link href="/privacy-policy">Aviso de Privacidad</Link>
+            <Link href="/terms_service">Términos y Condiciones</Link>
           </div>
           <p>Powered by Growthsuite technologies</p>
         </div>
